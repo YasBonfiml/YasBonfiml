@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1A3F,100:1E4FD6&height=180&section=header&text=Yasmin%20Bomfim&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=Analista%20de%20Dados%20Jr.%20em%20forma%C3%A7%C3%A3o&descAlignY=62&descSize=18&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1A3F,100:1E4FD6&height=180&section=header&text=Yasmin%20Bomfim&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=Analista%20de%20Dados%20Jr.&descAlignY=62&descSize=18&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=800&color=1E4FD6&center=true&vCenter=true&width=560&lines=Analista+de+Dados+Jr.+em+forma%C3%A7%C3%A3o;SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI+%E2%80%A2+MySQL;Estudando+Modelagem+de+Dados+e+ETL;Transformando+dados+em+decis%C3%B5es" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=800&color=1E4FD6&center=true&vCenter=true&width=560&lines=Analista+de+Dados+Jr.;SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI+%E2%80%A2+MySQL;Estudando+Modelagem+de+Dados+e+ETL;Transformando+dados+em+decis%C3%B5es" />
 
 </div>
 
@@ -55,7 +55,7 @@ const yasmin = {
 [ OK ] Módulo Python carregado
 [ OK ] Módulo Power BI carregado
 
-ROLE      : Analista de Dados Jr. 
+ROLE      : Analista de Dados Jr.
 STACK     : SQL, Python, Power BI, MySQL
 BUILDING  : primeiro projeto de análise ponta a ponta
 STUDYING  : modelagem de dados, ETL
